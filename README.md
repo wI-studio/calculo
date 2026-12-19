@@ -9,6 +9,10 @@ Calculatrice Android (WebView + page HTML embarquée), packagée en ZIP dans ce 
 | `Calculo-android.zip` | Archive de la version 1.0, conservée à titre d'historique |
 | `.github/workflows/build.yml` | Build de l'APK release signé, déclenché manuellement |
 
+Après chaque build, le workflow publie aussi l'APK sur la branche **`apk-latest`**
+(fichier unique `Calculo.apk`, historique remplacé à chaque run) — c'est de là que
+le site `wI-studio.github.io` récupère la version à publier.
+
 ## Nouveautés de la version 2.1
 - **Annuler ↶** (bouton ou `Ctrl+Z`) : annule `AC` ou le dernier `=`
 - **Copie** : tape sur le résultat pour le copier dans le presse-papier
